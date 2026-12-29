@@ -1,0 +1,21 @@
+{
+  "coordinate": "org.apache.pdfbox:pdfbox",
+  "baseline": "2.0.23",
+  "selectedCves": [
+    "CVE-2021-31811",
+    "CVE-2021-31812"
+  ],
+  "firstPatchedVersion": "2.0.24",
+  "candidates": [
+    "2.0.24",
+    "2.0.37",
+    "3.0.8"
+  ],
+  "expectedHighestCompatibleCandidate": "2.0.37",
+  "breakingCandidate": "3.0.8",
+  "sourceMigration": {
+    "from": "PDDocument.load(bytes)",
+    "to": "org.apache.pdfbox.Loader.loadPDF(bytes)"
+  },
+  "note": "Highest compatible means within this pinned candidate set; all compatibility outcomes require local verification. No artificial version ban."
+}

@@ -1,0 +1,11 @@
+--- a/src/main/java/com/example/compatiblelab/PdfSummaryService.java
++++ b/src/main/java/com/example/compatiblelab/PdfSummaryService.java
+@@ -16,7 +16,7 @@
+ 
+     public PdfSummary inspect(byte[] bytes) throws IOException {
+         // PDFBox 3.x removes this API; changing the version alone cannot compile.
+-        try (PDDocument document = PDDocument.load(bytes)) {
++        try (PDDocument document = org.apache.pdfbox.Loader.loadPDF(bytes)) {
+             return new PdfSummary(document.getDocumentInformation().getTitle(),
+                     document.getNumberOfPages());
+         }
